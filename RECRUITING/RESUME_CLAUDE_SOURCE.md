@@ -12,7 +12,7 @@ https://linkedin.com/in/spdr7
 
 ### PROFILE
 
-Student engineer building and testing AI and software systems independently. Current work focuses on local LLM inference, retrieval, tools, memory, provenance, verification, evaluation, and resource-aware execution on laptop-class hardware. Also builds scientific and computer-vision software.
+Student engineer building and testing AI and software systems independently. Current work focuses on local LLM inference, retrieval, tools, memory, provenance, verification, evaluation, and resource-aware execution on laptop-class hardware. Also conducts independent combinatorics research and builds scientific and computer-vision software.
 
 ### EDUCATION
 
@@ -48,6 +48,12 @@ SEE GPA: 3.67/4.0. KMC scholarship (50%). Intel Institute bridge course: ranked 
 **FoodCheck AI**
 - Built a Django application using YOLOv8 and OpenCV for food-freshness assessment and surplus-food routing.
 
+### RESEARCH
+
+**Induced saturation of 2C2 in the Boolean lattice — Independent Combinatorics Research**
+- Authored a Hexagon preprint, hexagon:2612.09384v1 (Dec. 27, 2026), proving an improved lower bound, exact values for 7≤n≤10 by exhaustive search, and two size-2n construction families for every n≥7.
+- Manuscript recently submitted to the Journal of Combinatorial Theory, Series A (JCTA); under review.
+
 ### RECOGNITION
 
 - NASA Space Apps Challenge 2026: Global Nominee; Galactic Problem Solver
@@ -78,10 +84,11 @@ Python, C, C++, JavaScript, C#, Java, Go, SQL, HTML/CSS, Node.js, React.js, Next
 
 - Keep to one page.
 - Preserve all factual limits.
-- Lead with Vector for AI/systems roles.
+- Lead with Vector for AI/systems roles, but keep the research preprint visible if space permits.
 - Do not call the candidate an AI expert.
 - Do not invent professional experience.
 - Do not add Rust, Docker, Kubernetes, PyTorch, PostgreSQL, etc. without source evidence.
+- Do not call the JCTA manuscript published, accepted, or peer-reviewed beyond its current under-review status.
 - Reduce generic adjectives.
 - Avoid excessive em dashes and formulaic three-part phrasing.
 - Prefer concrete verbs and numbers.

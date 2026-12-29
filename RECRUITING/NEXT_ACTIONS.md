@@ -1,60 +1,55 @@
-# Next actions
+# Recruiting Execution State
+**Updated:** December 29, 2026
 
-## Current execution state
+This file is an execution status record, not a checklist of work that has already been completed.
 
-The recruiting package is complete and the current company/role verification has been refreshed. Formal applications should only be made where the current posting and eligibility gates actually fit.
+## Completed
 
-OpenAI remains a direct technical-outreach target, but the previously tracked Applied Emerging Talent 2027 posting is closed. The current SpaceX inference opening is technically relevant but blocked by degree/experience and onsite requirements.
+### Core recruiting package
+- AI Systems resume finalized and audited.
+- Claude factual source, canonical fact sheet, editor prompt, handoff, and post-Claude adversarial audit completed.
+- Technical dossier completed.
+- Application matrix completed and current-role gates refreshed.
+- Big Tech current-verification record refreshed.
+- Big Tech execution plan refreshed.
+- Final Big Tech outreach source drafts added in `RECRUITING/BIG_TECH_OUTREACH_FINAL_2026-12-29.md`.
+- Specialist technical-outreach target list completed.
 
-## 1. Claude refinement
+### Gmail
+- Sixteen specialist-company outreach drafts remain saved and unsent.
+- The first-wave seven drafts were refreshed with direct public project links and tightened language:
+  - Georgi Gerganov
+  - Dmytro Dzhulgakov
+  - Akshat Bubna
+  - Ce Zhang
+  - Johannes Hagemann
+  - Michael Han
+  - Sameer Paranjpye
+- Big Tech messages are prepared as source drafts, but no Big Tech email has been sent because a verified direct professional contact channel is not established for those recipients.
 
-Give Claude:
-- the chosen resume variant
-- the exact job posting
-- the relevant cover-letter source
-- RECRUITING/CANONICAL_FACT_SHEET.md
-- RECRUITING/CLAUDE_MASTER_EDITOR_PROMPT.md
+### Current company/role reality
+- OpenAI Emerging Talent remains a live program for early-career candidates and explicitly includes self-taught learners, but the previously tracked Applied Emerging Talent 2027 posting is closed.
+- The current SpaceX AI Data Engineering roles are technically relevant but have degree/professional-experience and/or production-systems gates that make them watch/direct-contact targets rather than ordinary current applications.
+- Google Student Researcher remains a later university-stage route requiring Bachelor's/Master's enrollment.
+- NVIDIA, Microsoft, and Meta formal early-talent routes remain primarily university-stage.
+- Anthropic has no current internship route and remains a future technical/research target.
 
-Ask Claude to refine the materials without changing factual content.
+## Parallel technical evidence
+The private `ai-sec` benchmark/composition work is deliberately separated from the recruiting package.
 
-## 2. Final audit here
+Current status:
+- The A/B/C harness exists.
+- Benchmark scoring was corrected and provenance-gated.
+- A private PR is open: `ShivamDual/ai-sec#1`.
+- No Vector A/B/C capability result is claimed.
+- The only missing experimental evidence requires the actual laptop-side Qwen/llama.cpp/runtime environment.
 
-After Claude returns:
-- compare every claim to the fact sheet
-- check every metric
-- check role alignment
-- remove AI-sounding wording
-- check for accidental seniority inflation
-- verify current eligibility
-- verify links
+## What counts as the next real recruiting work
 
-## 3. Application order
+1. Send or otherwise use the already-prepared specialist drafts after verifying the current contact channel immediately before sending.
+2. Use the Big Tech source drafts for direct outreach through a verified channel.
+3. Apply only to live roles whose exact education, age, location, work-authorization, and experience requirements can be answered truthfully.
+4. When a serious technical response arrives, switch immediately to the role-specific resume + technical dossier + evidence workflow.
+5. Continue the Vector benchmark in parallel when the real laptop runtime is available.
 
-Start with opportunities where:
-- the project experience is explicitly accepted
-- the education requirement has a realistic equivalent path
-- the age and work-authorization situation can be answered truthfully
-
-Use direct outreach where the formal gate is clearly closed but the technical work is worth showing.
-
-## 4. Portfolio / GitHub
-
-Keep Vector / Zenith public at the documentation level.
-
-Do not publish the private migration archive or raw security-sensitive material.
-
-Keep the GitHub profile short.
-
-Use pins to direct attention to the strongest repositories when the GitHub UI makes that setting available.
-
-## 5. Evidence upgrades
-
-The highest-value next evidence is not more prose.
-
-It is:
-- an end-to-end Vector benchmark
-- a reproducible comparison against raw Qwen
-- a measured tool-use baseline
-- a measured retrieval baseline
-- a measured verifier/abstention baseline
-- one clear public technical write-up with commands and limitations
+Do not reopen resume architecture, Claude workflow design, company-list brainstorming, or generic recruiting strategy unless new evidence changes the decision.

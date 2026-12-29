@@ -10,7 +10,7 @@ This is intentionally not a recruiter list. The first wave prioritizes people wh
 | 1 | Dmytro Dzhulgakov | Co-Founder & CTO | Fireworks AI | dzhulgakov@fireworks.ai | inference systems, open models, performance |
 | 1 | Ce Zhang | Co-Founder & CTO | Together AI | ce@together.ai | inference, kernels, open model systems |
 | 1 | Johannes Hagemann | Co-Founder / CTO | Prime Intellect | johannes@primeintellect.ai | distributed AI systems, open models, tool-assisted reasoning |
-| 1 | Sameer Paranjpye | SVP Engineering | Baseten | sameer.paranjpye@baseten.co | model serving, reliability, inference infrastructure |
+| 1 | Sameer Paranjpye | Head of Engineering | Baseten | sameer.paranjpye@baseten.co | model serving, reliability, inference infrastructure |
 | 1 | Michael Han | CTO | Unsloth AI | michael@unsloth.ai | efficient open models, practical local training/inference |
 | 1 | Georgi Gerganov | llama.cpp / ggml | HF / ggml ecosystem | ggerganov@gmail.com | actual inference runtime underneath Vector |
 | 2 | Leandro von Werra | Head of Research | Hugging Face | leandro@huggingface.co | model training, evaluation, open ML research |

@@ -30,6 +30,30 @@ LinkedIn: https://linkedin.com/in/spdr7
 - International Youth Math Challenge 2026: qualified for Pre-Final Round
 - IYNA Journal: invited to publish International Neuroethics Essay Contest essay; under review
 
+## Independent Combinatorics Research
+
+**Title:** Induced saturation of 2C2 in the Boolean lattice: an improved lower bound and exact values up to dimension 10
+
+**Public preprint:** Hexagon, hexagon:2612.09384v1  
+**Version/date:** v1, December 27, 2026  
+**Author/contributor:** Shivam Prasad Raut  
+**Public URL:** https://hexagonmath.org/2612.09384v1
+
+Verified public record:
+- proves sat*(n,2C2) ≥ ceil((3n+2)/2) for every n≥3
+- exhaustive computer search establishes sat*(n,2C2) = 2n for 7≤n≤10
+- gives two families of size 2n for every n≥7 with no off-chain shackle
+- public record says the work is a mix of human-written and AI-generated text and that the author understands all parts
+- public provenance says Claude and DeepSeek assisted with C++/Python development, proof exploration, and drafting; the author formulated the direction, designed and directed the computational framework, audited completeness/symmetry edge cases, carried out exhaustive computations, and independently verified proofs, logs, and certificates
+
+**Journal status:** User reports that the manuscript was recently submitted to the Journal of Combinatorial Theory, Series A (JCTA) and is currently under review. Treat this as user-reported submission status, not an acceptance or publication claim.
+
+Do not call this paper:
+- published
+- accepted
+- peer-reviewed
+unless the status changes and is separately verified.
+
 ## Vector / Zenith
 
 Vector = underlying AI platform.
@@ -197,6 +221,7 @@ Use:
 - "independent AI systems engineering"
 - "AI systems / inference / software systems"
 - "independent project" where appropriate
+- "independent combinatorics research"
 - specific measurements and scope
 
 Avoid:

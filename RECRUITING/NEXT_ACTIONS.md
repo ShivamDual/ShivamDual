@@ -1,5 +1,11 @@
 # Next actions
 
+## Current execution state
+
+The recruiting package is complete and the current company/role verification has been refreshed. Formal applications should only be made where the current posting and eligibility gates actually fit.
+
+OpenAI remains a direct technical-outreach target, but the previously tracked Applied Emerging Talent 2027 posting is closed. The current SpaceX inference opening is technically relevant but blocked by degree/experience and onsite requirements.
+
 ## 1. Claude refinement
 
 Give Claude:

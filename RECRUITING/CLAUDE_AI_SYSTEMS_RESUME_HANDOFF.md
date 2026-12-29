@@ -15,20 +15,41 @@ The resume should make a technical reader understand, within the first third of 
 
 1. the candidate is still a student;
 2. Vector / Zenith is real hands-on systems work, not a classroom AI project;
-3. the work includes implementation, testing, failure analysis, and measurement.
+3. the work includes implementation, testing, failure analysis, and measurement;
+4. the candidate also has a real independent combinatorics research record with a public preprint and a current journal submission.
 
 Do not try to disguise the candidate's age or stage. That contrast is part of the story.
 
 ## Primary hierarchy
 
 1. Vector / Zenith
-2. SAR Cosmos
-3. Shiksha or one practical software project
+2. independent combinatorics research
+3. SAR Cosmos
 4. compact recognition section
 5. mentoring / leadership
 6. skills
 
-Do not let awards occupy more visual space than the strongest engineering evidence.
+Do not let awards occupy more visual space than the strongest engineering or research evidence.
+
+## Research placement
+
+The research preprint is unusually valuable for research-oriented readers.
+
+Use the exact public title:
+"Induced saturation of 2C2 in the Boolean lattice: an improved lower bound and exact values up to dimension 10"
+
+Safe status wording:
+"Hexagon preprint, Dec. 2026; manuscript submitted to Journal of Combinatorial Theory, Series A, under review."
+
+Do NOT write:
+- published in JCTA
+- accepted by JCTA
+- peer-reviewed by JCTA
+- forthcoming in JCTA
+
+The JCTA status is currently user-reported and should be treated as submission/under-review status.
+
+The public Hexagon record says the work proves an improved lower bound, establishes exact values 2n for 7≤n≤10 by exhaustive search, and gives two size-2n families for every n≥7. Keep mathematical claims concise on the one-page resume.
 
 ## Vector bullet priorities
 
@@ -58,6 +79,7 @@ Prefer:
 - abstained
 - reproduced
 - compared
+- proved, only when a mathematical theorem in the source supports it
 
 Avoid:
 - pioneered
@@ -76,6 +98,7 @@ Do not describe 175.34 tok/s as an intelligence or reasoning result.
 Do not imply the 3,312 mutation cases cover all possible attacks.
 Do not imply the Real-Qwen holdout proves general reliability.
 Do not imply Experiment Zero is solved.
+Do not turn a JCTA submission into an acceptance or publication.
 
 ## One-page cut order
 
@@ -88,6 +111,7 @@ If the page is too long, cut in this order:
 
 Do NOT cut:
 - Vector quantitative evidence
+- the research preprint + JCTA submission status
 - SAR Cosmos
 - education/status
 - core links
@@ -113,7 +137,7 @@ The document should still scan in roughly 15-20 seconds.
 Keep it to 1-2 sentences.
 
 The strongest positioning is approximately:
-student engineer + independent AI systems + constrained hardware + testing/evaluation.
+student engineer + independent AI systems + constrained hardware + testing/evaluation + independent combinatorics research.
 
 Do not call the candidate:
 - AI expert

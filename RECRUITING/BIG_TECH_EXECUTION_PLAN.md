@@ -10,12 +10,12 @@ The current pipeline has three lanes:
 
 ### Lane 1 — OpenAI: immediate direct technical attempt
 
-OpenAI is the only flagship company currently worth treating as a plausible formal wildcard while the candidate is still in secondary school.
+OpenAI is the only flagship company I would currently treat as a plausible formal wildcard while the candidate is still in secondary school.
 
 Current official materials:
 - Emerging Talent offers full-time early-career roles for 0–3 years of experience and explicitly includes self-taught learners.
-- OpenAI currently lists a Software Engineer, Applied Emerging Talent (2027) role.
-- OpenAI's hiring guide says it is not credential-driven and emphasizes demonstrated ability, technical work, and high potential.
+- OpenAI currently lists a Software Engineer, Applied Emerging Talent (2027) role in San Francisco.
+- OpenAI's Emerging Talent page explicitly includes self-taught learners; current careers listings also include the Applied Emerging Talent 2027 role.
 - OpenAI Residency remains a six-month pathway to a full-time role for researchers/engineers transitioning into AI, but the current application timing/eligibility must be checked before treating it as a live route.
 
 The correct move:
@@ -249,3 +249,27 @@ Enter university with:
 - relationships with engineers/researchers who saw the work before the recruiting cycle
 
 That is the asset we are building.
+
+
+## Current official verification links
+
+OpenAI:
+- https://openai.com/careers/emerging-talent/
+- https://openai.com/careers/
+- https://openai.com/careers/search/
+
+Google:
+- https://www.google.com/about/careers/applications/jobs/results/131518356678156998-student-researcher-bsms-wintersummer-2027
+
+NVIDIA:
+- https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/
+- https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/
+
+Microsoft:
+- https://careers.microsoft.com/v2/global/en/universityinternship
+
+Meta:
+- https://ai.meta.com/blog/future-of-ai-built-with-llama/
+
+Anthropic:
+- https://www.anthropic.com/careers

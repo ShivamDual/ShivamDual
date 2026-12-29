@@ -45,3 +45,70 @@ This is intentionally not a recruiter list. The first wave prioritizes people wh
 7. Sameer Paranjpye
 
 Reason: these people have the closest direct overlap with local inference, efficient model systems, and the infrastructure layer Vector is actually experimenting with.
+
+
+## Big-company filter — December 29, 2026
+
+The main recruiting strategy should prioritize organizations with enough scale to support international relocation, paid employment, and serious technical early-career programs.
+
+### Tier S: flagship targets
+
+**OpenAI**
+- Current Emerging Talent page explicitly says it offers full-time early-career roles for people with 0–3 years of experience and that self-taught learners can be considered.
+- Strongest fit for the current Vector / Zenith story.
+- Current formal roles may still have role-specific eligibility requirements, so direct technical outreach is more useful than pretending every opening is currently eligible.
+
+**NVIDIA**
+- NVIDIA says interns are employees and its university recruiting pipeline includes internships, Ignite, and new-college-grad hiring.
+- Ignite is a 12-week summer pre-internship for current freshmen and sophomores.
+- Particularly strong fit for local inference, hardware-constrained systems, performance measurement, and C/C++/Python work.
+
+**Microsoft**
+- Microsoft explicitly states that it provides visa sponsorship and relocation.
+- Its early-talent programs include Discovery and Explore for early university students.
+- Strong target once university enrollment makes the formal student path available.
+
+**Google / Google DeepMind**
+- Google currently has Student Researcher routes across Google Research, DeepMind, Google Cloud, and other teams.
+- Current 2027 BS/MS Student Researcher postings require Bachelor's/Master's enrollment and emphasize demonstrated research focus or a strong publication record.
+- The combinatorics preprint and Vector work make this a particularly strong future research-oriented target.
+
+**Meta**
+- Keep Meta as a flagship company because of its scale, technical environment, and history of recruiting young engineering talent.
+- Important correction: Meta University has ended; it accepted its final class and is not a current application route.
+- Current Meta internships are still primarily university-based, so the formal route is a later target rather than a current secondary-school application.
+
+**Anthropic**
+- Anthropic says it does not currently offer internships but does sponsor visas and green cards for eligible roles.
+- Treat it as a future technical/research/full-time target, not as the current internship route.
+
+### Tier A: only when a specific role is unusually strong
+
+Amazon, Apple, IBM, Palantir, and other large technology companies can be researched when a specific AI/systems/research role matches the evidence.
+
+Do not add them to the main outreach queue merely because they are large.
+
+## What happens to the existing 16 startup / infrastructure drafts
+
+Do not delete them.
+
+Reclassify them as **technical-interest / specialist contacts**, not the main relocation pipeline.
+
+The main outbound effort should move toward the Tier S companies above.
+
+Small AI-infrastructure companies can still be exceptionally useful for technical feedback and recognition, but their ability to relocate and employ an international secondary-school student should not be assumed.
+
+## Timing
+
+The current formal university programs are mostly not available to a secondary-school student yet. Do not fake eligibility.
+
+The near-term objective is to get the strongest technical work in front of the right engineers and research leaders now, then use the same evidence when university-level recruiting becomes available.
+
+For every future formal application, verify:
+- current student status requirement
+- age requirement
+- country/location
+- work authorization
+- visa sponsorship
+- degree requirement
+- whether the role is actually open

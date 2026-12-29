@@ -8,20 +8,21 @@ Do not treat all flagship companies as equivalent.
 
 The current pipeline has three lanes:
 
-### Lane 1 — OpenAI: immediate direct technical attempt
+### Lane 1 — OpenAI: immediate direct technical attempt + role monitoring
 
-OpenAI is the only flagship company I would currently treat as a plausible formal wildcard while the candidate is still in secondary school.
+OpenAI remains the strongest flagship technical wildcard, but the formal route must be described accurately.
 
 Current official materials:
 - Emerging Talent offers full-time early-career roles for 0–3 years of experience and explicitly includes self-taught learners.
-- OpenAI currently lists a Software Engineer, Applied Emerging Talent (2027) role in San Francisco.
-- OpenAI's Emerging Talent page explicitly includes self-taught learners; current careers listings also include the Applied Emerging Talent 2027 role.
-- OpenAI Residency remains a six-month pathway to a full-time role for researchers/engineers transitioning into AI, but the current application timing/eligibility must be checked before treating it as a live route.
+- The previously tracked Software Engineer, Applied Emerging Talent (2027) posting is no longer an active opening; recent job-index records report it was removed on December 16-17, 2026.
+- Therefore that specific posting is not part of the current formal application queue.
+- OpenAI's Emerging Talent page remains useful for monitoring future openings and community/networking opportunities.
+- Residency and other roles remain role-specific and should be checked at the time of application.
 
 The correct move:
 1. Directly show Vector / Zenith.
 2. Also show the combinatorics preprint because the combination demonstrates independent technical research.
-3. Do not claim eligibility for the Emerging Talent role until its exact posting requirements are checked.
+3. Do not submit against the now-closed Applied Emerging Talent 2027 posting; monitor for a new live opening and re-check its exact requirements.
 4. Do not lead with a resume attachment.
 5. Ask for technical interest/reaction first.
 6. If an OpenAI person responds, immediately switch to the role-specific resume + technical dossier workflow.
@@ -107,6 +108,10 @@ Only after Wave A:
 - infrastructure engineers
 - selected startup founders
 - open-source maintainers
+
+## SpaceX current assessment
+
+The current SpaceX Software Engineer, Inference (AI Data Engineering) role is unusually close to the Vector/llama.cpp/inference story, but it is not a realistic formal application for the present profile. The listing requires a bachelor's degree or 2+ years of professional software development experience in lieu of a degree, plus 1+ year of production backend/full-stack experience and 1+ year of Rust or C++, and the role is onsite in Palo Alto. It is therefore a watch/direct-technical-contact target rather than a normal application target now.
 
 ## What each company receives
 
@@ -257,6 +262,7 @@ OpenAI:
 - https://openai.com/careers/emerging-talent/
 - https://openai.com/careers/
 - https://openai.com/careers/search/
+- Archived listing reference for the closed Applied Emerging Talent 2027 role: https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511
 
 Google:
 - https://www.google.com/about/careers/applications/jobs/results/131518356678156998-student-researcher-bsms-wintersummer-2027

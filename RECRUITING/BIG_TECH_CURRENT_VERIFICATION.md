@@ -4,14 +4,15 @@ Verified December 29, 2026 from current official company sources.
 
 ## OpenAI
 
-Current careers page lists:
-- Software Engineer, Applied Emerging Talent (2027), San Francisco
-- AI Systems Engineer, Codex Agents
-- Software Engineer, Agent Infrastructure
-- Software Engineer, Agent Platform
-- Software Engineer, AI accelerator Runtime
-- Software Engineer, Model Serving Platform (Performance)
-- Software Engineer, Model Runtime
+Current Emerging Talent page:
+- full-time early-career roles in research, applied engineering, and product
+- 0-3 years of experience
+- explicitly includes self-taught learners
+
+Important current correction:
+- The specific "Software Engineer, Applied Emerging Talent (2027)" posting that appeared in the earlier verification is no longer an active opening. Recent job-index records report it was removed on December 16-17, 2026.
+- Therefore it must not be treated as a live formal application target.
+- The Emerging Talent pathway remains relevant for monitoring and direct technical relationship-building.
 
 Official Emerging Talent page:
 - full-time early-career roles designed for 0-3 years of experience
@@ -23,9 +24,9 @@ OpenAI's published Residency program information has also stated visa sponsorshi
 Status for Shivam:
 - technical fit: very high
 - formal secondary-school eligibility: not established
-- relocation capability: clearly exists at company level
-- sponsorship: exists for eligible pathways, but exact role must be checked
-- action: direct technical outreach + verify exact Applied Emerging Talent requirements before formal submission
+- the previously tracked Applied Emerging Talent 2027 posting is closed
+- relocation/sponsorship claims remain role-specific
+- action: direct technical outreach + monitor new Emerging Talent openings; do not submit against the closed 2027 posting
 
 Sources:
 https://openai.com/careers/emerging-talent/
@@ -123,7 +124,7 @@ https://www.anthropic.com/careers
 
 The useful distinction is:
 
-1. OpenAI is the strongest near-term wildcard because its current Emerging Talent material explicitly covers self-taught early-career candidates.
+1. OpenAI remains the strongest near-term technical wildcard because its current Emerging Talent material explicitly covers self-taught early-career candidates, although the previously tracked Applied Emerging Talent 2027 posting is now closed.
 2. Microsoft is the clearest verified relocation-capable university pipeline.
 3. Google is the strongest future research pipeline for the combination of mathematics + AI systems.
 4. NVIDIA is the strongest future hardware/inference pipeline.

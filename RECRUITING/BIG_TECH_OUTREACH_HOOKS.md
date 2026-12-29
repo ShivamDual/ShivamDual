@@ -2,7 +2,7 @@
 
 These are source drafts for direct technical outreach. They are intentionally short and should be personalized against the recipient's current work before sending.
 
-Do not send any message without verifying the recipient's current role and preferred contact channel.
+Do not send any message without verifying the recipient's current role and preferred contact channel. The names below are current-role targets, not verified email addresses.
 
 ## OpenAI — Mark Chen / AI research leadership
 
@@ -53,7 +53,7 @@ I'm not looking for a generic compliment or referral. I'm mainly interested in w
 Best,
 Shivam
 
-## Google Research — Cyrus Rashtchian / Da-Cheng Juan
+## Google Research — Yossi Matias
 
 Why:
 - Current Google Research work on agentic RAG, multi-agent systems, scientific discovery, verification, and engineering overlaps strongly with Vector.
@@ -61,7 +61,7 @@ Why:
 
 Draft:
 
-Hi Cyrus,
+Hi Yossi,
 
 I'm a secondary-school student in Nepal building a local AI system called Vector / Zenith and testing how much useful, verifiable work can be added around a very small model.
 
@@ -72,21 +72,21 @@ Separately, I have a public combinatorics preprint with exact saturation values 
 Vector: https://github.com/ShivamDual/Vector-Zenith
 Paper: https://hexagonmath.org/2612.09384v1
 
-I saw Google Research is working on agentic retrieval and research workflows, so I thought the overlap was unusually close. I'm not asking for a job; I'd be interested in your technical reaction to the direction.
+I saw Google Research is pushing agentic systems, scientific discovery, and research workflows, so I thought the overlap was unusually close. I'm not asking for a job; I'd be interested in your technical reaction to the direction.
 
 Best,
 Shivam
 
-## Microsoft AI — Mustafa Suleyman
+## Microsoft CoreAI — Jay Parikh
 
 Why:
 - model + systems + agentic execution
 - research and mathematical work
-- Microsoft has explicit visa sponsorship and relocation services for its recruiting pipeline, making the company strategically relevant later
+- Microsoft's current university recruiting materials explicitly describe visa sponsorship and relocation, making the company strategically relevant later
 
 Draft:
 
-Hi Mustafa,
+Hi Jay,
 
 I'm a secondary-school student in Nepal building and testing a small-model AI system rather than starting from a large hosted model.
 
@@ -97,7 +97,7 @@ I also recently published independent combinatorics research and submitted the m
 Vector: https://github.com/ShivamDual/Vector-Zenith
 Paper: https://hexagonmath.org/2612.09384v1
 
-I know I'm still far outside normal professional recruiting. I'm contacting you because the overlap with model systems, agentic execution, and research is unusually direct, and I'd rather show the technical work than send a generic application.
+I know I'm still outside normal professional recruiting. I'm contacting you because CoreAI's work on end-to-end agent systems and developer platforms is unusually close to what I'm building, and I'd rather show the technical work than send a generic application.
 
 Best,
 Shivam

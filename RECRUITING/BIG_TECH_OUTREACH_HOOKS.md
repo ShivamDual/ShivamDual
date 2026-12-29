@@ -102,27 +102,28 @@ I know I'm still outside normal professional recruiting. I'm contacting you beca
 Best,
 Shivam
 
-## Meta AI — Ahmad Al-Dahle
+## Meta Superintelligence Labs — Shengjia Zhao
 
 Why:
-- Llama/open-model ecosystem
-- efficiency and accessibility
-- agentic AI
-- Vector's local model focus
+- current Chief Scientist of Meta Superintelligence Labs
+- model reasoning and scientific evaluation
+- open-model / Llama ecosystem
+- Vector's local-model verification and negative-result discipline
 
 Draft:
 
-Hi Ahmad,
+Hi Shengjia,
 
-I'm a secondary-school student in Nepal building a local-first AI system around a small Qwen model and llama.cpp on an RTX 3050 laptop.
+I'm Shivam, a 16-year-old student engineer in Nepal working on a local AI systems project called Vector / Zenith.
 
-Vector / Zenith is mostly about the system around the model: retrieval, tools, governed memory, provenance, verification, execution traces, and resource control. The project has gone through real failures too. An early verifier accepted adversarial answers, a later version accepted forged-but-exact evidence, and I rebuilt the evidence path around canonical provenance before running a larger mutation audit.
+The baseline is Qwen3.5-0.8B through llama.cpp on an RTX 3050. The interesting part for me is the surrounding system: retrieval, tools, memory, provenance, verification, traces, and controlled evaluation. I am trying to measure whether those layers recover useful capability from a small model rather than simply assuming that more orchestration is better.
+
+I also keep negative results in the record. An early experiment that looked like future-token influence disappeared once the execution shape was properly controlled, so I retired the interpretation instead of keeping it as a result.
 
 Vector: https://github.com/ShivamDual/Vector-Zenith
+Paper: https://hexagonmath.org/2612.09384v1
 
-I also have a public combinatorics preprint currently under review at JCTA.
-
-The reason I'm reaching out is that Meta's work around open models, efficiency, and agentic systems is much closer to what I'm experimenting with than generic "AI app" development. I'm not asking for a referral; I'd be interested in your technical reaction if the project is worth a look.
+I'm not asking for a role or referral. Given your current research role at Meta Superintelligence Labs, I thought this was worth putting directly in front of someone who can tell me whether the evaluation question is scientifically meaningful.
 
 Best,
 Shivam

@@ -82,3 +82,8 @@ Create:
 3. software / systems version
 
 The three versions should share the same factual backbone but change emphasis, not invent new content.
+
+
+## Cover letters and application answers
+
+The companion refinement protocol is in `RECRUITING/CLAUDE_REFINEMENT_PROTOCOL.md`. Use it for both resumes and cover letters.
